@@ -1,4 +1,4 @@
-from langchain.prompts import ChatPromptTemplate, HumanMessagePromptTemplate, SystemMessagePromptTemplate
+from langchain_core.prompts import ChatPromptTemplate, HumanMessagePromptTemplate, SystemMessagePromptTemplate
 from langchain_groq.chat_models import ChatGroq
 from langchain_core.output_parsers import StrOutputParser
 from dotenv import load_dotenv
